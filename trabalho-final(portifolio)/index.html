@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akira Takenouchi | Portfólio</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="#inicio">Akira Takenouchi</a>
+    <button type="button" id="botao-menu" class="botao-menu" aria-expanded="false" aria-controls="menu">Menu</button>
+    <nav id="menu" class="menu" aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button type="button" id="botao-tema">Tema escuro</button>
+  </header>
+
+  <main>
+    <section id="inicio" class="capa">
+      <div class="avatar" aria-hidden="true">AT</div>
+      <h1>Akira Prenholato Takenouchi</h1>
+      <p>Experiência em Python e banco de dados Oracle</p>
+      <a class="botao-capa" href="#projetos">Ver meus projetos</a>
+    </section>
+
+    <section id="sobre" class="secao">
+      <h2>Sobre mim</h2>
+      <p>Olá! Meu nome é Akira, nasci em <time datetime="2006-10-13">13/10/2006</time> e tenho <span id="idade">20</span> anos. Tenho experiência com programação em Python e com banco de dados Oracle.</p>
+    </section>
+
+    <section id="habilidades" class="secao">
+      <h2>Habilidades</h2>
+      <div class="grade">
+        <article class="cartao">
+          <h3>Python</h3>
+          <p>Linguagem de programação em que tenho experiência.</p>
+        </article>
+        <article class="cartao">
+          <h3>Oracle</h3>
+          <p>Experiência com banco de dados Oracle.</p>
+        </article>
+        <article class="cartao">
+          <h3>HTML, CSS e JavaScript</h3>
+          <p>Tecnologias usadas para criar este portfólio.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projetos" class="secao">
+      <h2>Projetos e práticas</h2>
+      <div class="filtros" role="group" aria-label="Filtrar projetos">
+        <button type="button" class="filtro ativo" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="filtro" data-filtro="python" aria-pressed="false">Python</button>
+        <button type="button" class="filtro" data-filtro="oracle" aria-pressed="false">Oracle</button>
+        <button type="button" class="filtro" data-filtro="web" aria-pressed="false">Web</button>
+      </div>
+      <div class="grade">
+        <article class="cartao projeto" data-categoria="python">
+          <h3>Práticas em Python</h3>
+          <p>Estudos e experiência com a linguagem Python.</p>
+        </article>
+        <article class="cartao projeto" data-categoria="oracle">
+          <h3>Banco de dados Oracle</h3>
+          <p>Estudos e experiência com o banco de dados Oracle.</p>
+        </article>
+        <article class="cartao projeto" data-categoria="web">
+          <h3>Meu portfólio</h3>
+          <p>Este site, com layout responsivo e tema claro e escuro.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contato" class="secao">
+      <h2>Contato</h2>
+      <address>E-mail: <a href="mailto:akira.takenouchi@sempreceub.com">akira.takenouchi@sempreceub.com</a></address>
+      <form id="formulario" novalidate>
+        <label for="nome">Nome</label>
+        <input type="text" id="nome" autocomplete="name">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" autocomplete="email">
+
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" rows="4"></textarea>
+
+        <button type="submit" class="botao">Enviar</button>
+        <p id="aviso" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Akira Prenholato Takenouchi</p>
+  </footer>
+</body>
+</html>
